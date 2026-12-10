@@ -45,10 +45,10 @@
 | 38 | zechariah | Zechariah | Zakaria | AT | 14 |
 | 39 | malachi | Malachi | Malakia | AT | 4 |
 | 40 | matthew | Matthew | Matio | NT | 28 |
-| 41 | mark | Mark | Marc | NT | 16 |
+| 41 | mark | Mark | Marka | NT | 16 |
 | 42 | luke | Luke | Lioka | NT | 24 |
 | 43 | john | John | Jaona | NT | 21 |
-| 44 | acts | Acts | Asa | NT | 28 |
+| 44 | acts | Acts | Asan'ny Apostoly | NT | 28 |
 | 45 | romans | Romans | Romana | NT | 16 |
 | 46 | 1-corinthians | 1 Corinthians | 1 Korintianina | NT | 16 |
 | 47 | 2-corinthians | 2 Corinthians | 2 Korintianina | NT | 13 |
@@ -56,11 +56,11 @@
 | 49 | ephesians | Ephesians | Efesianina | NT | 6 |
 | 50 | philippians | Philippians | Filipianina | NT | 4 |
 | 51 | colossians | Colossians | Kolosianina | NT | 4 |
-| 52 | 1-thessalonians | 1 Thessalonians | 1 Thesalonianina | NT | 5 |
-| 53 | 2-thessalonians | 2 Thessalonians | 2 Thesalonianina | NT | 3 |
+| 52 | 1-thessalonians | 1 Thessalonians | 1 Tesalonianina | NT | 5 |
+| 53 | 2-thessalonians | 2 Thessalonians | 2 Tesalonianina | NT | 3 |
 | 54 | 1-timothy | 1 Timothy | 1 Timoty | NT | 6 |
 | 55 | 2-timothy | 2 Timothy | 2 Timoty | NT | 4 |
-| 56 | titus | Titus | Tito | NT | 3 |
+| 56 | titus | Titus | Titosy | NT | 3 |
 | 57 | philemon | Philemon | Filemona | NT | 1 |
 | 58 | hebrews | Hebrews | Hebreo | NT | 13 |
 | 59 | james | James | Jakoba | NT | 5 |

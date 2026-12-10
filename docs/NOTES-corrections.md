@@ -18,18 +18,18 @@ Le champ `text` ne contient qu'un caractère invisible (espace de largeur nulle)
 | Livre | Chapitre | Verset |
 |---|---|---|
 | Matthieu (Matio) | 17 | 21 |
-| Marc (Marc) | 7 | 16 |
-| Marc (Marc) | 9 | 44 |
-| Marc (Marc) | 9 | 46 |
-| Marc (Marc) | 11 | 26 |
-| Marc (Marc) | 15 | 28 |
+| Marc (Marka) | 7 | 16 |
+| Marc (Marka) | 9 | 44 |
+| Marc (Marka) | 9 | 46 |
+| Marc (Marka) | 11 | 26 |
+| Marc (Marka) | 15 | 28 |
 | Luc (Lioka) | 17 | 36 |
 | Luc (Lioka) | 23 | 17 |
 | Jean (Jaona) | 5 | 4 |
-| Actes (Asa) | 8 | 37 |
-| Actes (Asa) | 15 | 34 |
-| Actes (Asa) | 24 | 7 |
-| Actes (Asa) | 28 | 29 |
+| Actes (Asan'ny Apostoly) | 8 | 37 |
+| Actes (Asan'ny Apostoly) | 15 | 34 |
+| Actes (Asan'ny Apostoly) | 24 | 7 |
+| Actes (Asan'ny Apostoly) | 28 | 29 |
 | Romains (Romana) | 16 | 24 |
 
 ## 2. Versets français sans équivalent (probablement fusionnés dans le verset précédent, à vérifier)
