@@ -1,4 +1,4 @@
-# Baiboly malagasy (mg1865) — points à rectifier
+# Baiboly malagasy (baiboly-mg) — points à rectifier
 
 Référence : version française Louis Segond 1910 (`ls1910`, projet Vivum).
 Source du texte malagasy : `baiboly-mg/` (copié depuis `Vivum/public/bibles/mg1865`, téléchargé via getbible.net).
@@ -17,14 +17,14 @@ Le champ `text` ne contient qu'un caractère invisible (espace de largeur nulle)
 
 | Livre | Chapitre | Verset |
 |---|---|---|
-| Matthieu (Matiasy) | 17 | 21 |
+| Matthieu (Matio) | 17 | 21 |
 | Marc (Marc) | 7 | 16 |
 | Marc (Marc) | 9 | 44 |
 | Marc (Marc) | 9 | 46 |
 | Marc (Marc) | 11 | 26 |
 | Marc (Marc) | 15 | 28 |
-| Luc (Loaka) | 17 | 36 |
-| Luc (Loaka) | 23 | 17 |
+| Luc (Lioka) | 17 | 36 |
+| Luc (Lioka) | 23 | 17 |
 | Jean (Jaona) | 5 | 4 |
 | Actes (Asa) | 8 | 37 |
 | Actes (Asa) | 15 | 34 |
